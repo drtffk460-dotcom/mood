@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MOOD COFFEE — кофе, который задаёт настроение. Заказывайте любимые напитки с доставкой.">
+<title>MOOD COFFEE — поймай свой вкус</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#21150f;--cream:#fff8ed;--paper:#f6ead8;--caramel:#b96b35;--lime:#d8fa55;--orange:#ff713d;--muted:#806f60;--line:rgba(33,21,15,.13);--shadow:0 22px 70px rgba(48,27,13,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow-x:hidden}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 44px));margin:auto}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.display{font-family:Unbounded,Manrope,sans-serif;letter-spacing:-.065em;line-height:.98}.btn{border:0;border-radius:999px;padding:15px 23px;font-weight:800;background:var(--lime);color:var(--ink);transition:.25s;display:inline-flex;align-items:center;gap:10px}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #d8fa5555}.btn.dark{background:var(--ink);color:white}.btn.outline{background:transparent;border:1px solid var(--line)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:5}.logo{font:800 21px Unbounded;letter-spacing:-.08em}.logo span{color:var(--caramel)}.navlinks{display:flex;gap:27px;font-size:13px;font-weight:700}.navright{display:flex;align-items:center;gap:12px}.cart-btn{border:1px solid var(--line);border-radius:999px;background:white;padding:11px 16px;font-weight:800}.hero{position:relative;min-height:690px;padding:60px 0 90px;overflow:hidden;background:radial-gradient(ellipse at 75% 42%,#e9b879 0,transparent 36%),linear-gradient(125deg,#fff8ed 25%,#f2dfc5 100%)}.hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px}.hero h1{font-size:clamp(48px,7vw,92px);max-width:680px;margin:20px 0 25px}.hero h1 em{font-style:normal;color:var(--caramel)}.hero p{max-width:430px;color:var(--muted);line-height:1.75}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-art{height:510px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:420px;height:420px;border:1px dashed #9f704c66;border-radius:50%;animation:spin 24s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:var(--orange)}.orbit:before{top:40px;left:45px}.orbit:after{right:25px;bottom:90px;background:var(--lime)}@keyframes spin{to{transform:rotate(360deg)}}.cup{position:relative;width:245px;height:335px;transform:rotate(-8deg);filter:drop-shadow(25px 35px 22px #603a2533);animation:float 4s ease-in-out infinite}.cup-lid{height:30px;background:#3a2419;border-radius:50% 50% 18% 18%;position:absolute;top:0;width:100%;z-index:2;border:5px solid #d5c1a8}.cup-body{position:absolute;top:18px;left:8px;right:8px;height:310px;clip-path:polygon(0 0,100% 0,85% 100%,15% 100%);border-radius:0 0 35px 35px;background:linear-gradient(90deg,#9c4d20,#e2a35d 28%,#f5d4a3 52%,#a95628 100%);overflow:hidden}.coffee{position:absolute;inset:0;background:linear-gradient(180deg,#f6d5a0 0 17%,#9b4c23 18% 40%,#d98d49 41% 100%);opacity:.9}.ice{position:absolute;width:54px;height:52px;background:#fff2d6aa;border:2px solid #fff9;border-radius:13px;transform:rotate(25deg);box-shadow:inset -8px -8px 12px #9a5c3344}.ice.i1{top:55px;left:42px}.ice.i2{top:85px;right:35px;transform:rotate(-17deg)}.ice.i3{top:160px;left:90px}.cup-label{position:absolute;top:135px;left:25px;right:25px;background:var(--lime);padding:17px 5px;text-align:center;transform:rotate(2deg);font:800 18px Unbounded;letter-spacing:-.08em;z-index:2}.splash{position:absolute;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,#d78a4c55 0 42%,transparent 43%);filter:blur(1px)}.sticker{position:absolute;background:var(--lime);padding:13px 17px;border-radius:50%;font-weight:900;transform:rotate(12deg);right:0;top:70px}.float-tag{position:absolute;left:0;bottom:80px;background:white;border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);font-size:12px;font-weight:800;transform:rotate(-7deg)}@keyframes float{50%{transform:translateY(-15px) rotate(-5deg)}}.ticker{background:var(--lime);padding:16px 0;overflow:hidden;white-space:nowrap;font:700 14px Unbounded}.ticker span{display:inline-block;animation:marquee 22s linear infinite}.ticker b{margin:0 35px;color:var(--caramel)}@keyframes marquee{to{transform:translateX(-50%)}}section{padding:105px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.section-head h2{font-size:clamp(34px,5vw,58px);margin:12px 0 0}.section-head p{max-width:350px;color:var(--muted);line-height:1.7;font-size:14px}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:#fff;border-radius:25px;padding:16px;position:relative;overflow:hidden;transition:.3s;border:1px solid #00000008}.product:hover{transform:translateY(-8px);box-shadow:var(--shadow)}.product-visual{height:235px;border-radius:18px;background:linear-gradient(145deg,#f4dfc4,#e7bd8e);display:grid;place-items:center;position:relative;overflow:hidden}.product:nth-child(2) .product-visual{background:linear-gradient(145deg,#d9e7b5,#a8c47b)}.product:nth-child(3) .product-visual{background:linear-gradient(145deg,#eac4a8,#c98158)}.drink{width:105px;height:165px;border-radius:12px 12px 25px 25px;background:linear-gradient(90deg,#6e351d,#c57b43 45%,#f0c58f);border:4px solid #ffffff99;box-shadow:15px 20px 25px #52321d33;position:relative;transform:rotate(-7deg);transition:.4s}.product:hover .drink{transform:rotate(4deg) translateY(-8px)}.drink:before{content:"";position:absolute;top:-10px;left:-5px;right:-5px;height:17px;border-radius:50%;background:#fff2d9;border:3px solid #fff}.drink:after{content:"MOOD";position:absolute;top:65px;left:0;right:0;background:var(--lime);text-align:center;padding:8px 0;font:800 11px Unbounded}.product:nth-child(2) .drink{background:linear-gradient(90deg,#55743c,#9cbf69,#d6e5a7)}.product:nth-child(3) .drink{background:linear-gradient(90deg,#5b2819,#a64e2a,#e7a36a)}.product-info{padding:18px 5px 5px}.product-info h3{margin:0 0 7px;font-size:18px}.product-info p{margin:0;color:var(--muted);font-size:12px;line-height:1.6;min-height:40px}.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:18px}.price{font:700 19px Unbounded}.add{border:0;background:var(--ink);color:white;width:42px;height:42px;border-radius:50%;font-size:22px;transition:.2s}.add:hover{background:var(--caramel);transform:rotate(90deg)}.pill{position:absolute;top:27px;left:27px;background:var(--lime);padding:7px 11px;border-radius:30px;font-size:10px;font-weight:900;z-index:2}.story{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.story h2{font-size:clamp(40px,6vw,70px);margin:18px 0}.story p{color:#c6b7a9;line-height:1.8;max-width:460px}.story-art{height:430px;border-radius:28px;background:radial-gradient(circle at 50% 50%,#d99a5c,#76452d 60%,#39251c);display:grid;place-items:center;position:relative;overflow:hidden}.bean{font-size:160px;filter:drop-shadow(15px 25px 15px #0008);transform:rotate(-30deg);animation:float 5s infinite}.story-ring{position:absolute;width:300px;height:300px;border:1px solid #fff6;border-radius:50%;animation:spin 18s linear infinite}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.benefit{border-top:1px solid #ffffff33;padding-top:15px}.benefit strong{display:block;font:700 25px Unbounded;color:var(--lime);margin-bottom:8px}.benefit small{color:#c6b7a9}.delivery{background:var(--paper)}.delivery-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.delivery h2{font-size:clamp(38px,5vw,60px);margin:14px 0}.steps{display:grid;gap:13px;margin-top:30px}.step{display:flex;gap:16px;align-items:center;background:#fff9;padding:16px;border-radius:16px}.step-num{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--lime);font-weight:900;flex:none}.delivery-card{background:var(--cream);border-radius:28px;padding:30px;box-shadow:var(--shadow);transform:rotate(2deg)}.delivery-card h3{font:700 24px Unbounded;margin:0 0 20px}.map-visual{height:230px;border-radius:18px;background-color:#e8d8c0;background-image:linear-gradient(30deg,transparent 48%,#c9b99f 49%,#c9b99f 51%,transparent 52%),linear-gradient(120deg,transparent 48%,#c9b99f 49%,#c9b99f 51%,transparent 52%);background-size:55px 55px;display:grid;place-items:center;position:relative}.pin{font-size:48px;filter:drop-shadow(0 5px 4px #0003);animation:bob 1.5s infinite}@keyframes bob{50%{transform:translateY(-8px)}}.delivery-card p{color:var(--muted);font-size:13px;line-height:1.7}.cta{background:var(--orange);color:var(--ink);text-align:center;position:relative;overflow:hidden}.cta h2{font-size:clamp(38px,6vw,68px);max-width:800px;margin:15px auto 25px}.cta p{max-width:480px;margin:0 auto 28px;line-height:1.7}.footer{background:#1b120e;color:#fff4e8;padding:55px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:40px}.footer p,.footer a{color:#b9a99a;font-size:13px}.footer-links{display:flex;gap:22px;flex-wrap:wrap}.footer-bottom{border-top:1px solid #ffffff22;padding-top:20px;display:flex;justify-content:space-between;gap:15px;color:#a89584;font-size:11px}.modal-backdrop{position:fixed;inset:0;background:#160e0bd9;z-index:20;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{background:var(--cream);border-radius:25px;width:min(560px,100%);max-height:90vh;overflow:auto;padding:25px;box-shadow:var(--shadow)}.modal-head{display:flex;justify-content:space-between;align-items:center}.modal h2{font:700 25px Unbounded}.close{border:0;background:#eee1d1;border-radius:50%;width:38px;height:38px;font-size:20px}.cart-line{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px}.qty{display:flex;align-items:center;gap:9px}.qty button{border:0;background:var(--paper);border-radius:50%;width:27px;height:27px}.total{display:flex;justify-content:space-between;font:700 19px Unbounded;padding:20px 0}.field{display:grid;gap:6px;margin:12px 0}.field label{font-size:11px;font-weight:800}.field input,.field textarea{width:100%;border:1px solid var(--line);background:white;border-radius:12px;padding:13px;outline:none}.field input:focus,.field textarea:focus{border-color:var(--caramel)}.checkout-note{font-size:11px;color:var(--muted);line-height:1.6}.empty{text-align:center;padding:35px 0;color:var(--muted)}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:13px 20px;border-radius:99px;opacity:0;pointer-events:none;transition:.3s;z-index:30;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-menu{display:none}
+@media(max-width:800px){.navlinks{display:none}.hero{padding-top:35px;min-height:auto}.hero-grid,.story-grid,.delivery-grid{grid-template-columns:1fr}.hero-art{height:400px;order:-1}.hero h1{font-size:clamp(45px,13vw,70px)}.orbit{width:330px;height:330px}.cup{transform:scale(.85) rotate(-8deg)}.section-head{display:block}.section-head p{margin-top:15px}.products{grid-template-columns:1fr 1fr}.story-grid{gap:30px}.story-art{height:320px}.delivery-grid{gap:30px}.benefits{gap:8px}.benefit strong{font-size:18px}.footer-bottom{display:block;line-height:2}}
+@media(max-width:520px){.wrap{width:calc(100% - 30px)}.nav{height:70px}.logo{font-size:18px}.cart-btn{padding:10px 12px;font-size:12px}.hero-art{height:340px}.orbit{width:280px;height:280px}.cup{transform:scale(.72) rotate(-8deg)}.sticker{right:-2px;top:35px}.float-tag{bottom:25px}.products{grid-template-columns:1fr}.product-visual{height:220px}section{padding:72px 0}.benefits{grid-template-columns:1fr}.delivery-card{padding:18px}.footer-links{gap:14px}}
+
+.drink,.product:nth-child(n) .drink,.product:hover .drink{width:100%;height:100%;background:none;border:0;border-radius:0;box-shadow:none;transform:none}.drink:before,.drink:after{content:none}
+.scene{display:block;width:100%;height:100%;overflow:visible;cursor:pointer;outline:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .5s cubic-bezier(.2,1.4,.4,1),filter .3s}.scene:hover,.scene:focus-visible{filter:brightness(1.06) drop-shadow(0 8px 10px #52321d33)}
+.cup{filter:drop-shadow(18px 28px 20px #603a2533)}.splash,.orbit,.float-tag,.sticker{pointer-events:none}
+.product:nth-child(n) .product-visual .drink{position:absolute;inset:10px 0 6px;width:auto;height:auto}
+.steam{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;opacity:0;animation:steam 3.2s ease-in-out infinite}@keyframes steam{30%{opacity:.75}to{opacity:0;transform:translateY(-22px)}}
+.product{box-shadow:0 8px 24px #30150d0d}.product h3{letter-spacing:-.02em}.price{letter-spacing:-.04em}.story,.delivery{box-shadow:inset 0 24px 40px -30px #0004}
+.bean{width:190px;font-size:0}.pin{width:46px;font-size:0}h1,h2,h3{text-wrap:balance}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.scene .cube,.scene .surf,.scene .dew{transform-box:fill-box;transform-origin:center}
+.product:hover .cube{animation:bob 2.2s ease-in-out infinite alternate}.product:hover .surf{animation:sway 2.4s ease-in-out infinite alternate}.product:hover .dew{animation:dew 2s ease-in infinite}
+@keyframes bob{to{translate:2px -4px;rotate:7deg}}@keyframes sway{to{translate:0 -2px;rotate:2deg}}@keyframes dew{to{translate:0 7px;opacity:0}}@keyframes turn{to{rotate:360deg}}@keyframes drift{to{translate:0 -10px;rotate:12deg}}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln>span{display:block}
+.deco{position:absolute;width:var(--w);animation:drift 5s ease-in-out infinite alternate;pointer-events:none}
+.orb{transform-origin:200px 200px;animation:turn 30s linear infinite}.story-art svg{width:100%;max-width:440px;overflow:visible}.beanG{transform-origin:200px 200px;animation:sway 6s ease-in-out infinite alternate;transition:scale .6s}.story-art:hover .beanG{scale:1.05}
+.route{display:grid;place-items:center}.route svg{width:100%;border-radius:28px}
+.off,.off *{animation-play-state:paused!important}
+.add.ok{font-size:0!important}.add.ok:after{content:"";display:inline-block;width:6px;height:12px;border:solid currentColor;border-width:0 2.5px 2.5px 0;rotate:45deg}
+:focus-visible{outline:3px solid var(--caramel);outline-offset:3px}
+@media(max-width:700px){.deco:nth-of-type(n+4){display:none}.deco{width:calc(var(--w)*.7)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+*{-webkit-tap-highlight-color:transparent}
+.story-art,.scene,.add,.btn{-webkit-user-select:none;user-select:none}
+svg:focus:not(:focus-visible),button:focus:not(:focus-visible){outline:none}
+.pourC{position:absolute;left:0;pointer-events:none;z-index:40}
+
+.pouring .cube{animation:bob .45s ease-in-out infinite alternate!important}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.07;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-art .deco{transform:translate(calc(var(--px,0)*var(--d)),calc(var(--py,0)*var(--d)));transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.cup .scene .glass>path:nth-of-type(3){translate:calc(var(--px,0)*14px) 0;transition:translate .6s;stroke-width:8}
+.wave{display:block;width:100%;height:56px;margin-bottom:-1px}
+.stk{display:inline-block;width:86px;rotate:-10deg;margin-top:14px;transition:rotate .4s,scale .4s}.stk:hover{rotate:6deg;scale:1.08}
+.cur{position:fixed;left:0;top:0;width:30px;height:30px;margin:-15px;pointer-events:none;z-index:70;opacity:0;transition:opacity .2s}
+.cur svg{width:100%;transition:scale .25s}.cur.on{opacity:1}.cur.hot svg{scale:.6}.cur.hot{margin:8px}.cur.down svg{scale:.75 .6}
+.cur i{position:absolute;inset:-7px;border:1.5px dashed #b96b35;border-radius:50%;scale:0;transition:scale .3s}.cur.art i{scale:1}
+@media(hover:hover) and (pointer:fine){.hero-art,.story-art>svg,.scene{cursor:none!important}}
+
+.drink .scene{scale:1.4;transition:transform .35s,scale .45s cubic-bezier(.3,1.4,.5,1)}.product:hover .drink .scene{scale:1.48}
+.cup .scene{scale:1.38}
+.product{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.navlinks a{position:relative;padding:6px 0}.navlinks a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--caramel);scale:0 1;transform-origin:left;transition:scale .25s ease-out}.navlinks a:hover:after,.navlinks a:focus-visible:after,.navlinks a[aria-current]:after{scale:1 1}
+.logo span{display:inline-block;transition:translate .25s cubic-bezier(.3,1.8,.5,1)}.logo:hover span{translate:0 -5px}
+.btn,.add,.cart-btn,.qty button{transition:translate .2s,scale .15s,background-color .2s}.btn:hover{translate:0 -2px}.btn:active,.add:active,.cart-btn:active,.qty button:active{scale:.94}button:disabled{opacity:.45;cursor:not-allowed}
+.product .drink .scene.pouring{scale:.96}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="logo" href="#">MOOD<span>.</span>COFFEE</a>
+  <nav class="navlinks"><a href="#menu">Меню</a><a href="#story">О нас</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a></nav>
+  <div class="navright"><button class="cart-btn" onclick="openCart()">Корзина <span id="cartCount">0</span> · <span id="cartSum">0 ₽</span></button></div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div><div class="eyebrow">Кофе • настроение • момент</div><h1 class="display">Поймай<br>свой <em>вкус.</em></h1><p>Кофе, который делает обычный день чуточку ярче. Смелые сочетания, любимая классика и настроение в каждом стакане.</p><div class="hero-actions"><a class="btn" href="#menu">Выбрать напиток ↗</a><a class="btn outline" href="#story">Наша история</a></div></div>
+  <div class="hero-art"><div class="splash"></div><div class="orbit"></div><div class="cup"><div class="cup-lid"></div><div class="cup-body"><div class="coffee"></div><i class="ice i1"></i><i class="ice i2"></i><i class="ice i3"></i><div class="cup-label">MOOD<br>ON.</div></div></div><div class="sticker">GOOD<br>MOOD!</div><div class="float-tag">✦ Сделано с любовью<br>и хорошим зерном</div></div>
+ </div>
+</section>
+<div class="ticker"><span>СВОЙ РИТМ • СВОЙ ВКУС • СВОЁ НАСТРОЕНИЕ <b>✳</b> КОФЕ — ЭТО БОЛЬШЕ, ЧЕМ КОФЕ <b>✳</b> СВОЙ РИТМ • СВОЙ ВКУС • СВОЁ НАСТРОЕНИЕ <b>✳</b> КОФЕ — ЭТО БОЛЬШЕ, ЧЕМ КОФЕ <b>✳</b> </span></div>
+<section id="menu"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Выбирай настроение</div><h2 class="display">Меню<br>на сегодня.</h2></div><p>От нежной классики до ярких авторских сочетаний. Выбирай то, что подходит именно этому моменту.</p></div>
+<div class="products">
+ <article class="product"><span class="pill">ХИТ ПРОДАЖ</span><div class="product-visual"><div class="drink"></div></div><div class="product-info"><h3>Айс карамель латте</h3><p>Эспрессо, молоко, лёд и тягучая солёная карамель.</p><div class="product-bottom"><span class="price">390 ₽</span><button class="add" onclick="addToCart('Айс карамель латте',390)">+</button></div></div></article>
+ <article class="product"><span class="pill">НОВИНКА</span><div class="product-visual"><div class="drink"></div></div><div class="product-info"><h3>Матча латте</h3><p>Японская матча и нежное молоко. Мягкий заряд энергии.</p><div class="product-bottom"><span class="price">420 ₽</span><button class="add" onclick="addToCart('Матча латте',420)">+</button></div></div></article>
+ <article class="product"><div class="product-visual"><div class="drink"></div></div><div class="product-info"><h3>Испанский латте</h3><p>Двойной эспрессо, молоко и сладкая сгущённая нотка.</p><div class="product-bottom"><span class="price">380 ₽</span><button class="add" onclick="addToCart('Испанский латте',380)">+</button></div></div></article>
+ <article class="product"><div class="product-visual"><div class="drink"></div></div><div class="product-info"><h3>Флэт уайт</h3><p>Плотный эспрессо и бархатистая молочная текстура.</p><div class="product-bottom"><span class="price">290 ₽</span><button class="add" onclick="addToCart('Флэт уайт',290)">+</button></div></div></article>
+ <article class="product"><div class="product-visual"><div class="drink"></div></div><div class="product-info"><h3>Колд брю</h3><p>Долгая холодная экстракция. Чистый вкус и лёгкая сладость.</p><div class="product-bottom"><span class="price">350 ₽</span><button class="add" onclick="addToCart('Колд брю',350)">+</button></div></div></article>
+ <article class="product"><div class="product-visual"><div class="drink"></div></div><div class="product-info"><h3>Мокка</h3><p>Эспрессо, шоколад и молоко — маленькое удовольствие.</p><div class="product-bottom"><span class="price">390 ₽</span><button class="add" onclick="addToCart('Мокка',390)">+</button></div></div></article>
+</div></div></section>
+<section class="story" id="story"><div class="wrap story-grid"><div><div class="eyebrow">Не просто кофейня</div><h2 class="display">Создаём<br>моменты.</h2><p>MOOD COFFEE — место, где вкус встречается с настроением. Мы любим качественное зерно, честные ингредиенты и детали, которые превращают привычный кофе-брейк в маленький ритуал.</p><a class="btn" href="#menu">Найти свой вкус ↗</a><div class="benefits"><div class="benefit"><strong>01</strong><small>Отборное зерно</small></div><div class="benefit"><strong>02</strong><small>Готовим вручную</small></div><div class="benefit"><strong>03</strong><small>Любовь к деталям</small></div></div></div><div class="story-art"><div class="story-ring"></div><div class="bean">☕</div></div></div></section>
+<section class="delivery" id="delivery"><div class="wrap delivery-grid"><div><div class="eyebrow">Кофе уже близко</div><h2 class="display">Твой mood.<br>Твоя доставка.</h2><p style="color:var(--muted);line-height:1.8">Закажи любимый напиток онлайн — мы приготовим его и передадим курьеру. Или забери заказ сам, когда будет удобно.</p><div class="steps"><div class="step"><span class="step-num">1</span><div><b>Выбери напиток</b><div style="font-size:12px;color:var(--muted)">Добавь любимое в корзину</div></div></div><div class="step"><span class="step-num">2</span><div><b>Оформи заказ</b><div style="font-size:12px;color:var(--muted)">Укажи адрес и способ получения</div></div></div><div class="step"><span class="step-num">3</span><div><b>Лови настроение</b><div style="font-size:12px;color:var(--muted)">Мы приготовим и доставим</div></div></div></div></div><div class="delivery-card"><h3>Мы уже рядом ☺</h3><div class="map-visual"><div class="pin">📍</div></div><p><b>Доставка и самовывоз</b><br>Доступность, стоимость и время доставки зависят от адреса. Уточним условия при подтверждении заказа.</p><button class="btn dark" onclick="openCart()">Оформить заказ ↗</button></div></div></section>
+<section class="cta"><div class="wrap"><div class="eyebrow">Небольшой повод порадовать себя</div><h2 class="display">Твой день заслуживает хорошего кофе.</h2><p>Выбери напиток, выдохни и наслаждайся моментом. Остальное мы возьмём на себя.</p><a class="btn dark" href="#menu">В меню за настроением ↗</a></div></section>
+</main>
+<footer class="footer" id="contacts"><div class="wrap"><div class="footer-top"><div><a class="logo" href="#">MOOD<span>.</span>COFFEE</a><p>Кофе, который задаёт настроение.</p></div><div class="footer-links"><a href="#menu">Меню</a><a href="#story">О нас</a><a href="#delivery">Доставка</a><a href="tel:+70000000000">+7 (000) 000-00-00</a><a href="mailto:hello@moodcoffee.ru">hello@moodcoffee.ru</a></div></div><div class="footer-bottom"><span>© 2025 MOOD COFFEE. Демонстрационный сайт.</span><span><a href="#">Политика конфиденциальности</a> · <a href="#">Условия доставки и оплаты</a></span></div></div><p class="demo-note" style="margin:18px 0 0;text-align:center;color:#a89584;font-size:11px;line-height:1.6">Это демо-версия сайта MOOD COFFEE. Информация и функциональность представлены исключительно в демонстрационных целях.</p></footer>
+<div class="modal-backdrop" id="cartModal" onclick="if(event.target===this)closeCart()"><div class="modal"><div class="modal-head"><h2>Твоя корзина</h2><button class="close" onclick="closeCart()">×</button></div><div id="cartContent"></div></div></div>
+<div class="toast" id="toast">Добавлено в корзину</div>
+<script>
+const cart={};
+const money=n=>n.toLocaleString('ru-RU')+' ₽';
+function addToCart(name,price){if(!cart[name])cart[name]={price,qty:0};cart[name].qty++;renderCart();showToast(name+' добавлен');}
+function changeQty(name,delta){cart[name].qty+=delta;if(cart[name].qty<=0)delete cart[name];renderCart();}
+function cartTotals(){let count=0,sum=0;Object.values(cart).forEach(x=>{count+=x.qty;sum+=x.qty*x.price});return{count,sum}}
+function renderCart(){const {count,sum}=cartTotals();document.getElementById('cartCount').textContent=count;document.getElementById('cartSum').textContent=money(sum);const el=document.getElementById('cartContent');if(!count){el.innerHTML='<div class="empty">Пока здесь пусто<br><small>Добавь напиток из меню — и настроение станет лучше.</small></div><button class="btn dark" style="width:100%;justify-content:center" onclick="closeCart();document.querySelector(\'#menu\').scrollIntoView()">Перейти в меню</button>';return}
+let rows=Object.entries(cart).map(([name,x])=>`<div class="cart-line"><div><b>${name}</b><br><small>${money(x.price)} × ${x.qty}</small></div><div class="qty"><button onclick="changeQty('${name}',-1)">−</button><b>${x.qty}</b><button onclick="changeQty('${name}',1)">+</button></div></div>`).join('');
+el.innerHTML=rows+`<div class="total"><span>Итого</span><span>${money(sum)}</span></div><form onsubmit="submitOrder(event)"><div class="field"><label>ВАШЕ ИМЯ</label><input required name="name" placeholder="Как к вам обращаться"></div><div class="field"><label>ТЕЛЕФОН</label><input required name="phone" type="tel" placeholder="+7 (___) ___-__-__"></div><div class="field"><label>ГОРОД</label><input required name="city" placeholder="Ваш город"></div><div class="field"><label>АДРЕС ДОСТАВКИ</label><input name="address" placeholder="Улица, дом, квартира"></div><div class="field"><label>КОММЕНТАРИЙ К ЗАКАЗУ</label><textarea name="comment" rows="2" placeholder="Например, без сахара"></textarea></div><div class="field"><label>ПОЛУЧЕНИЕ</label><select name="delivery" style="padding:13px;border:1px solid var(--line);border-radius:12px;background:white"><option>Курьерская доставка</option><option>Самовывоз</option></select></div><p class="checkout-note">Нажимая «Отправить заявку», вы соглашаетесь на обработку персональных данных. Это демонстрационная форма: заказ не отправляется в кофейню, оплата не списывается. Для запуска подключите сервер, службу доставки и платёжный шлюз (например, ЮKassa или Т-Банк).</p><button class="btn dark" type="submit" style="width:100%;justify-content:center">Отправить заявку · ${money(sum)}</button></form>`}
+function openCart(){renderCart();document.getElementById('cartModal').classList.add('open');document.body.style.overflow='hidden'}
+function closeCart(){document.getElementById('cartModal').classList.remove('open');document.body.style.overflow=''}
+function showToast(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1800)}
+function submitOrder(e){e.preventDefault();showToast('Демо: подключите backend для приёма заказов');}
+renderCart();
+
+/* Иллюстрации напитков и анимация наливания */
+(()=>{
+const NS='http://www.w3.org/2000/svg',calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// цвета слоёв: верх, середина, низ; поток; тип частиц; лёд; пар
+const D=[['#f3d9b1','#c98a4b','#7a3f1d','#b87438','caramel',1,0],['#eef4cf','#a9c66c','#f4efdc','#9dbb5e','leaf',1,0],['#f6e3c4','#a9693a','#ecd2a4','#a56b3d','milk',1,0],['#f4dfbd','#b87a48','#4a2314','#7b4526','bean',0,1],['#8a4a28','#4f2412','#2a1007','#4a2010','bean',1,0],['#f1dcc0','#8a4b31','#3b1a10','#6b3420','choco',0,1]];
+const el=(tag,a,p)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e};
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,clamp=t=>Math.max(0,Math.min(1,t));
+function detail(svg,n,[top,bot,rx,ly,shape]){
+ const g=svg.querySelector('.glass'),label=g.lastElementChild,add=h=>label.insertAdjacentHTML('beforebegin',h);
+ const drops=[[80,95],[118,124],[84,140],[115,82],[122,100]].map(([x,y])=>`<path class="dew" d="M${x} ${y}q4 6 0 8t0-8" fill="#fff" opacity=".75"/>`).join('');
+ const handle=(d,c)=>g.insertAdjacentHTML('afterbegin',`<path d="${d}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round"/>`);
+ if(n==0)add(drops+'<path d="M118 43v34q0 7 4 0V60l4-3V43" fill="#b8651f"/>');
+ if(n==1)add('<g class="surf" fill="#f7f8e4"><ellipse cx="100" cy="72" rx="38" ry="7"/><circle cx="82" cy="70" r="6"/><circle cx="97" cy="67" r="8"/><circle cx="115" cy="70" r="6"/></g><circle cx="108" cy="67" r="1.5" fill="#6f9a35"/><circle cx="90" cy="71" r="1" fill="#6f9a35"/>');
+ if(n==2)add('<g class="surf" fill="none" stroke="#fff0d2" stroke-linecap="round"><path d="M75 140q12-10 24-2t26-4" stroke-width="7"/><path d="M80 70L87 150M120 70L113 150" stroke-width="1" opacity=".6"/></g>');
+ if(n==3){handle('M142 104q28-3 22 18t-31 20','#e9d5bb');
+  add(`<ellipse cx="100" cy="164" rx="62" ry="10" fill="#e9d5bb"/><path d="${shape}" fill="#fff8ed"/><path d="M62 104q3 30 25 45" fill="none" stroke="#e9d5bb" stroke-width="5" stroke-linecap="round"/><ellipse cx="100" cy="92" rx="46" ry="11" fill="#9a5a2e" stroke="#fff8ed" stroke-width="3"/><g class="surf" fill="#fbe9cc"><path d="M100 100c-24-3-27-13-13-15q9 0 13 5 4-5 13-5c14 2 11 12-13 15Z"/><path d="M100 90l-11-6q11-3 11 1 0-4 11-1Z"/></g>`)}
+ if(n==4)add(drops+'<path d="M112 62V160" stroke="#f0a94a" stroke-width="6" opacity=".45"/><path d="M73 72H127" stroke="#fff" opacity=".7"/>');
+ if(n==5){handle('M134 90q30 0 28 24t-28 26','#f4e3cd');
+  add('<g class="surf"><path d="M64 72q4-20 36-20t36 20q-36 12-72 0Z" fill="#fff3df"/><path d="M76 66l9-7 10 9 10-10 10 9 9-6" fill="none" stroke="#46200f" stroke-width="2.5" stroke-linecap="round"/></g>')}
+}
+function build(host,d,n,hero){
+ const [a,b,c,flow,kind,ice,hot]=d,id='g'+n;
+ const S=[[42,168,30,108,'M70 42H130L123 160Q122 168 113 168H87Q78 168 77 160Z'],[66,159,40,112,'M60 66H140C142 120 132 159 112 159H88C68 159 58 120 60 66Z'],[60,162,36,112,'M64 60H136Q119 105 133 154Q132 162 123 162H77Q68 162 67 154Q81 105 64 60Z'],[92,158,46,128,'M54 92H146Q144 158 100 158Q56 158 54 92Z'],[58,164,27,112,'M73 58H127V156Q127 164 119 164H81Q73 164 73 156Z'],[72,160,36,116,'M64 72H136V140Q136 160 116 160H84Q64 160 64 140Z']][hero?0:n];
+ const shape=hero?'M58 52H142L130 190Q129 200 118 200H82Q71 200 70 190Z':S[4];
+ const top=hero?52:S[0],bot=hero?200:S[1],rx=hero?42:S[2];
+ const cube=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><g class="cube"><rect width="22" height="21" rx="6" fill="#fff" opacity=".34" stroke="#fff" stroke-width="1.4"/><path d="M4 15V6Q4 4 7 4H15" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></g></g>`;
+ host.innerHTML=`<svg class="scene" viewBox="0 0 200 220" role="button" tabindex="0" aria-label="Налить напиток">
+ <defs><clipPath id="${id}c"><path d="${shape}"/></clipPath><linearGradient id="${id}l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset=".22" stop-color="${a}"/><stop offset=".45" stop-color="${b}"/><stop offset=".72" stop-color="${b}"/><stop offset="1" stop-color="${c}"/></linearGradient><linearGradient id="${id}s"><stop offset="0" stop-color="#3b1808" stop-opacity=".35"/><stop offset=".25" stop-color="#fff" stop-opacity=".25"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#3b1808" stop-opacity=".42"/></linearGradient></defs>
+ <ellipse cx="100" cy="${bot+5}" rx="${rx+6}" ry="6" fill="#3b1808" opacity=".18"/>
+ <g class="cupT" opacity="0"><path d="M168 180q19-1 14 12t-20 10" fill="none" stroke="#fff8ed" stroke-width="6"/><path d="M122 172H170L164 203Q162 211 152 211H140Q130 211 128 203Z" fill="#fff8ed"/><ellipse cx="146" cy="172" rx="24" ry="6" fill="#d9c3a6"/><ellipse class="fill" cx="146" cy="174" rx="0" ry="0" fill="${flow}"/></g>
+ <path class="stream" fill="${flow}"/><path class="shine" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.3" stroke-linecap="round"/>
+ <g class="glass">
+  <path d="${shape}" fill="#fff" opacity=".3"/>
+  <g clip-path="url(#${id}c)"><g class="liq"><rect x="-40" y="${top+13}" width="280" height="${bot-top-13}" fill="url(#${id}l)"/><rect x="-40" y="${bot-1}" width="280" height="140" fill="${c}"/><ellipse cx="100" cy="${top+13}" rx="90" ry="5" fill="${a}"/>${kind=='bean'&&hot?`<path d="M100 ${top+17}c-22-7-9-17 0-7 9-10 22 0 0 7z" fill="#fff6e4"/>`:''}${ice?cube(78,top+18,-14)+cube(103,top+30,19)+cube(86,top+54,8):''}${kind=='caramel'||kind=='choco'?`<path d="M62 ${top+14}q14 3 12 30t8 22q5-20 1-32t12-6q4 26 12 18t-1-24q16-2 18 40t10 6V${top+10}Z" fill="${kind=='choco'?'#3a160b':'#b8651f'}" opacity=".8"/>`:''}</g>
+   <path d="${shape}" fill="url(#${id}s)"/></g>
+  ${hero?'':`<path d="${shape}" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2.5"/><path d="M${108-rx} ${top+14}L${116-rx} ${bot-16}" stroke="#fff" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>`}
+  <ellipse cx="100" cy="${top}" rx="${rx}" ry="${hero?8:6}" fill="${hero?'#3a2419':'none'}" stroke="${hero?'#d5c1a8':'#fff'}" stroke-width="3"/>
+  ${hero?'<path d="M72 46Q76 34 100 34T128 46Z" fill="#4b3022"/><ellipse cx="112" cy="40" rx="7" ry="2.5" fill="#1d100a"/>':''}
+  <g transform="translate(100 ${hero?122:S[3]}) scale(${hero?1.25:.85})"><path d="M-31-15Q0-10 31-15L29 13Q0 18-29 13Z" fill="#d8fa55"/><text y="${hero?0:4}" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="800" font-size="12" fill="#21150f">MOOD</text>${hero?'<text y="12" text-anchor="middle" font-family="Unbounded,sans-serif" font-weight="800" font-size="11" fill="#21150f">ON.</text>':''}</g>
+ </g>
+ ${hot||hero?[88,102,115].map((x,i)=>`<path class="steam" style="animation-delay:${i*.9}s" d="M${x} ${top-10}q-9-10 0-19t0-19"/>`).join(''):''}
+ <g class="fx"></g></svg>`;
+ if(!hero)detail(host.firstElementChild,n,S);
+ const svg=host.firstElementChild,q=k=>svg.querySelector('.'+k),g=q('glass'),liq=q('liq'),cupT=q('cupT'),fill=q('fill'),st=q('stream'),sh=q('shine'),fx=q('fx');
+ let start=0,raf=0,last=0,parts=[],queue=[],prev=0,sl=0,sv=0,ring=0,drips=0;
+ liq.querySelector('ellipse').remove();
+ const wave=el('path',{fill:a},liq),Y=top+13,mid=(top+bot)/2;
+ const back=el('g',{});g.before(back);
+ // приёмный бокал прозрачный: видно, как поднимается напиток
+ const cid=id+'r',bowl='M124 162H170L165 201Q164 207 157 207H137Q130 207 129 201Z';
+ cupT.removeAttribute('opacity');
+ cupT.innerHTML=`<clipPath id="${cid}"><path d="${bowl}"/></clipPath><ellipse cx="147" cy="209" rx="27" ry="4" fill="#3b1808" opacity=".2"/><path d="${bowl}" fill="#fff" opacity=".25"/><g clip-path="url(#${cid})"><path class="lv" fill="${flow}"/><path class="foam" fill="none" stroke="${a}" stroke-width="3.5"/></g><path d="${bowl}" fill="none" stroke="#fff" stroke-width="2"/><path d="M130 170L133 196" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/><ellipse class="r1" fill="none" stroke="#fff" stroke-width="1.2"/>`;
+ const [thick,wob,speed,rate,part,pc,hc,hw,op]=[[1.35,.5,6,.3,'drop','#c97b28','#ffd28a',1.8,1],[.9,2,11,.14,'leaf','#8aaa4c','#eef4cf',1.3,1],[1.15,.8,8,.12,'drop','#f6e3c4','#fff0d2',4.5,1],[.75,.6,7,.1,'milk','#fffaf0','#fff6e4',3,1],[.8,1.2,18,.2,'drop','#8a4a28','#f0a94a',1.3,.78],[1.3,.9,9,.16,'choco','#46200f','#b0744f',1.8,1]][hero?0:n];
+ q('stream').setAttribute('fill-opacity',op);q('shine').setAttribute('stroke',hc);q('shine').setAttribute('stroke-width',hw);
+ const lv=q('lv'),foam=q('foam'),r1=q('r1');
+ const seg=(t,a,b)=>clamp((t-a)/(b-a)),back_=x=>1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2),set=(e,o)=>{for(const k in o)e.setAttribute(k,o[k])};
+ function spawn(x,y,vx,vy,k,color,size=1,layer=fx){
+  if(parts.length>50)return;
+  const p=el('g',{},layer);
+  if(k=='drop')el('ellipse',{rx:1.7,ry:2.4,fill:color},p);
+  else if(k=='ice'){el('rect',{x:-8,y:-8,width:16,height:16,rx:5,fill:'#eefaff','fill-opacity':.55,stroke:'#fff','stroke-width':1.3},p);el('path',{d:'M-4 3V-3Q-4-4-2-4H3',fill:'none',stroke:'#fff','stroke-width':1.6},p)}
+  else if(k=='bean'){el('ellipse',{rx:5.5,ry:7.5,fill:'#4a2413'},p);el('path',{d:'M1-6q-6 5-1 12',fill:'none',stroke:'#c08a5e','stroke-width':1.4},p)}
+  else if(k=='leaf')el('path',{d:'M0-10Q11-1 0 10Q-9 0 0-10ZM0-7Q2 1 0 9',fill:'#6f9a35',stroke:'#cfe58f'},p);
+  else if(k=='choco'){el('rect',{x:-7,y:-7,width:14,height:14,rx:2.5,fill:'#46200f'},p);el('path',{d:'M-4-4H4V4',fill:'none',stroke:'#96603f','stroke-width':1.5},p)}
+  else el('path',{d:'M0-9C3-3 7 0 7 3.5A7 7 0 0 1-7 3.5C-7 0-3-3 0-9Z',fill:k=='milk'?'#fffaf0':'#c97b28'},p);
+  parts.push({p,x,y,vx,vy,size,k,age:0,r:Math.random()*40-20,w:(Math.random()-.5)*(k=='drop'?0:240),max:k=='drop'?.55:1.35});
+ }
+ function pose(t){ // угол: замах, наклон с лёгким перелётом, возврат с отдачей
+  const A=hero?62:72;
+  if(t<.22)return -6*Math.sin(seg(t,0,.22)*Math.PI/2);
+  if(t<1.15){const u=ease(seg(t,.22,1.15));return -6+(A+6)*u+3*Math.sin(u*Math.PI)*u}
+  if(t<2.75)return A+Math.sin((t-1.15)*1.9)*1.6;
+  if(t<3.75)return A*(1-back_(seg(t,2.75,3.75)));
+  return 0;
+ }
+ function frame(now){
+  const dt=Math.max(.001,Math.min(.033,(now-last)/1000));last=now;
+  const t=start?(now-start)/1000:9,ang=pose(t),tilt=clamp(ang/(hero?62:72));
+  const lx=100+rx-5*tilt,ly=top+(hero?10:7)*tilt;
+  const sq=t<.5?Math.sin(seg(t,0,.5)*Math.PI)*.045:0;
+  g.setAttribute('transform',`translate(${lx} ${ly}) rotate(${ang}) translate(${-100-rx} ${-top}) translate(100 ${bot}) scale(${1+sq} ${1-sq}) translate(-100 ${-bot})`);
+  svg.querySelector(':scope>ellipse').setAttribute('opacity',.18*(1-.8*tilt));
+  svg.classList.toggle('pouring',!!start);const su=svg.querySelector('.surf');if(su)su.style.scale=start&&!calm?.35+.65*ease(seg(t,1.3,3.2)):'';
+  svg.querySelectorAll('.steam').forEach(e=>e.style.visibility=start?'hidden':'');
+  // поверхность качается как затухающая пружина
+  const om=(ang-prev)/dt;prev=ang;
+  sv+=(-90*sl-5*sv-om*.55)*dt;sl=Math.max(-14,Math.min(14,sl+sv*dt));
+  const drained=t<2.75?ease(seg(t,.85,2.75)):1-ease(seg(t,3.6,4.8));
+  let d=`M-40 ${Y+40}`;
+  for(let x=-40;x<=240;x+=10)d+=`L${x} ${Y+sl*(x-100)/45+Math.sin(x*.09+now*.009)*Math.abs(sl)*.18}`;
+  wave.setAttribute('d',d+`L240 ${Y+40}Z`);
+  liq.setAttribute('transform',`translate(0 ${drained*(hero?38:28)}) rotate(${-ang} 100 ${mid})`);
+  // бокал въезжает с пружиной и мягко уезжает
+  const enter=back_(seg(t,.15,.8)),exit=ease(seg(t,4.3,4.95));
+  cupT.setAttribute('transform',`translate(0 ${(1-enter)*45+exit*30})`);
+  cupT.style.opacity=seg(t,.15,.4)*(1-exit);
+  const level=ease(seg(t,1.15,3.05)),ey=204-level*34;
+  const rip=Math.sin(t*19)*2.2*seg(t,1.1,1.4)*(1-seg(t,2.9,3.8));
+  let c2=`M120 ${ey}`;for(let x=130;x<=180;x+=10)c2+=`Q${x-5} ${ey+((x/10)%2?rip:-rip)} ${x} ${ey}`;
+  lv.setAttribute('d',level?c2+'V215H120Z':'');foam.setAttribute('d',level?c2:'');
+  // поток: настоящая парабола, утончается при падении и в конце
+  const head=Math.pow(seg(t,.9,1.22),2),tail=Math.pow(seg(t,2.7,3.05),2),ex=145;
+  if(head>tail){
+   const L=[],R=[],M=[],power=seg(t,.9,1.4)*(1-.7*seg(t,2.35,2.95));
+   for(let n=0;n<=28;n++){
+    const u=tail+(head-tail)*n/28,w=Math.sin(u*9-t*speed)*wob*u;
+    const x=lx+(ex-lx)*u+w,y=ly+(ey-ly)*u*u;
+    const r=(1.3+4*power)*thick*(1-.48*u)*(1+Math.sin(u*14-t*19)*.09);
+    L.push(`${x-r} ${y}`);R.unshift(`${x+r*.8} ${y}`);M.push(`${x-r*.35} ${y}`);
+   }
+   st.setAttribute('d','M'+L.join('L')+'L'+R.join('L')+'Z');sh.setAttribute('d','M'+M.join('L'));
+   if(head==1){
+    if(Math.random()<rate)spawn(ex,ey-2,(Math.random()-.5)*(part=='leaf'?90:55),-35-Math.random()*35,part,pc,part=='drop'?.8:.4);
+    ring=(ring+dt*1.8)%1;set(r1,{cx:ex,cy:ey,rx:4+ring*16,ry:1+ring*3,opacity:1-ring});
+   }
+  }else{st.setAttribute('d','');sh.setAttribute('d','');r1.setAttribute('opacity',0)}
+  // две последние капли с края
+  if(drips<2&&t>3+drips*.22&&t<4){spawn(lx+(drips?-1:2),ly+5,drips?3:12,10,'drop',flow,1-drips*.25);drips++}
+  queue=queue.filter(o=>{if(now<o.at)return true;spawn(...o.args);return false});
+  parts=parts.filter(o=>{
+   const drag=o.k=='drop'?1:Math.pow(.25,dt);
+   o.age+=dt;o.vx*=drag;o.vy=o.vy*drag+(o.k=='drop'?380:190)*dt;o.x+=o.vx*dt;o.y+=o.vy*dt;o.r+=o.w*dt;o.w*=drag;
+   const grow=o.size*back_(clamp(o.age/.22)),flip=o.k=='drop'?1:.75+.25*Math.cos(o.age*6+o.size*9);
+   set(o.p,{transform:`translate(${o.x} ${o.y}) rotate(${o.r}) scale(${grow*flip} ${grow})`,opacity:1-seg(o.age,o.max*.65,o.max)});
+   if(o.age>o.max){o.p.remove();return false}return true});
+  if(t>5)start=0;
+  raf=start||parts.length||queue.length||Math.abs(sl)+Math.abs(sv)>.3?requestAnimationFrame(frame):0;
+ }
+ function play(){
+  const now=performance.now();
+  if(!calm){
+   // ингредиенты вылетают веером по очереди: дальние мельче и за стаканом
+   [[-78,-150,1.1,kind],[62,-175,.7,ice?'ice':'milk'],[-30,-195,.75,'milk'],[92,-115,1.15,ice?'ice':kind],[20,-205,.95,kind]].forEach(([vx,vy,size,k],n)=>
+    queue.push({at:now+120+n*75,args:[100+vx*.2,top+8,vx,vy,k,flow,size,size<.9?back:fx]}));
+  }
+  if(!start){start=now;drips=0}else sv+=60; // повторный клик взбалтывает напиток
+  if(!raf){last=now;raf=requestAnimationFrame(frame)}
+ }
+ svg.addEventListener('click',play);
+ svg.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();play()}});
+ svg.addEventListener('pointermove',e=>{if(calm||e.pointerType!='mouse')return;const r=svg.getBoundingClientRect();svg.style.transform=`rotate(${((e.clientX-r.left)/r.width-.5)*9}deg) translateY(-4px)`});
+ svg.addEventListener('pointerleave',()=>svg.style.transform='');
+ frame(performance.now());
+}
+document.querySelectorAll('.drink').forEach((h,i)=>build(h,D[i%D.length],i));
+build(document.querySelector('.cup'),D[0],'h',true);
+document.querySelector('.bean').innerHTML='<svg viewBox="0 0 100 130" width="100%"><defs><radialGradient id="bg" cx=".35" cy=".3"><stop offset="0" stop-color="#b8743f"/><stop offset=".55" stop-color="#6b341a"/><stop offset="1" stop-color="#2b1108"/></radialGradient></defs><ellipse cx="50" cy="65" rx="44" ry="60" fill="url(#bg)"/><path d="M54 9C20 45 78 80 46 121" fill="none" stroke="#200b04" stroke-width="8" stroke-linecap="round"/><path d="M59 12C28 46 84 80 53 118" fill="none" stroke="#d49a66" stroke-opacity=".5" stroke-width="2"/><ellipse cx="28" cy="42" rx="7" ry="17" transform="rotate(28 28 42)" fill="#fff" opacity=".18"/></svg>';
+document.querySelector('.pin').innerHTML='<svg viewBox="0 0 40 52" width="100%"><path d="M20 51C8 35 2 28 2 19a18 18 0 0 1 36 0c0 9-6 16-18 32Z" fill="#ff713d"/><circle cx="20" cy="19" r="7" fill="#fff8ed"/></svg>';
+})();
+</script>
+<script>
+(()=>{
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches,E='cubic-bezier(.2,.8,.2,1)';
+const bean=(x,y,k,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})"><ellipse rx="9" ry="13" fill="#6b341a"/><path d="M1-11q-9 10 0 22" fill="none" stroke="#d49a66" stroke-width="2"/></g>`;
+const art=$('.hero-art'),star='<path d="M0-14Q2-2 14 0Q2 2 0 14Q-2 2-14 0Q-2-2 0-14Z" fill="#ff713d"/>';
+[[8,12,34,bean(0,0,1,30)],[84,8,28,star],[4,70,22,'<path d="M0-13C5-4 10 0 10 5A10 10 0 0 1-10 5C-10 0-5-4 0-13Z" fill="#b96b35"/>'],[88,56,30,bean(0,0,1,-35)],[22,88,46,'<path d="M-14 4q7-14 14-2t14-6" fill="none" stroke="#21150f" stroke-width="2" stroke-linecap="round"/>']].forEach(([x,y,w,d],i)=>art.insertAdjacentHTML('beforeend',`<svg class="deco" viewBox="-15 -15 30 30" aria-hidden="true" style="left:${x}%;top:${y}%;--w:${w}px;animation-delay:${-i}s">${d}</svg>`));
+const st=$('.story-art');if(st)st.innerHTML=`<svg viewBox="0 0 400 400" aria-hidden="true"><defs><radialGradient id="stB" cx=".34" cy=".28" r=".8"><stop offset="0" stop-color="#c4844c"/><stop offset=".5" stop-color="#6e351b"/><stop offset="1" stop-color="#261007"/></radialGradient></defs>
+<g fill="none" stroke="#b96b35" stroke-opacity=".5"><circle cx="200" cy="200" r="150" stroke-dasharray="2 9"/><ellipse cx="200" cy="200" rx="188" ry="80" transform="rotate(-18 200 200)"/></g>
+<g class="orb">${bean(350,200,1.3,40)}<circle cx="80" cy="115" r="7" fill="#d8fa55"/></g><g class="orb" style="animation-duration:19s;animation-direction:reverse"><circle cx="200" cy="50" r="10" fill="#ff713d"/><circle cx="90" cy="300" r="4" fill="#b96b35"/></g>
+<ellipse cx="212" cy="340" rx="90" ry="13" fill="#21150f" opacity=".14"/><g class="beanG"><path d="M217 78C285 86 312 157 297 222C280 299 217 334 160 311C100 286 89 213 112 154C132 103 169 73 217 78Z" fill="url(#stB)"/><path d="M225 82C151 135 268 217 170 312" fill="none" stroke="#1c0a04" stroke-width="15" stroke-linecap="round"/><path d="M235 88C167 140 280 219 184 308" fill="none" stroke="#d49a66" stroke-opacity=".55" stroke-width="3"/><path d="M129 191Q134 130 181 103" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="10" stroke-linecap="round"/></g></svg>`;
+const dl=$('#delivery .delivery-grid').children[1],P='M70 285C70 200 190 260 190 180S320 180 325 95';
+dl.className='route';dl.removeAttribute('style');dl.innerHTML=`<svg viewBox="0 0 400 360" role="img" aria-label="Маршрут доставки от кофейни до вас"><rect width="400" height="360" fill="#f6ead8"/>
+<g stroke="#fff8ed" stroke-width="18" fill="none"><path d="M-10 120H410M-10 232H410M130-10V370M265-10V370"/></g><g fill="#d9e7b5"><rect x="150" y="30" width="95" height="65" rx="18"/><rect x="285" y="255" width="90" height="75" rx="18"/></g>
+<path d="${P}" fill="none" stroke="#21150f" stroke-opacity=".15" stroke-width="5"/><path id="rt" d="${P}" fill="none" stroke="#b96b35" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(48 275)"><path d="M2 8H42L36 58H8Z" fill="#b96b35"/><rect y="2" width="44" height="9" rx="4" fill="#3a2419"/><rect x="7" y="24" width="30" height="15" fill="#d8fa55"/><text x="22" y="35" text-anchor="middle" font-size="8" font-weight="800" fill="#21150f">MOOD</text></g>
+<g transform="translate(325 95)"><circle id="ring" r="14" fill="none" stroke="#ff713d" stroke-width="3" opacity="0"/><path d="M0 0C-12-17-20-25-20-36a20 20 0 0 1 40 0C20-25 12-17 0 0Z" fill="#ff713d"/><circle cy="-36" r="7" fill="#fff8ed"/></g>
+<circle id="mk" cx="70" cy="285" r="10" fill="#d8fa55" stroke="#21150f" stroke-width="3"/></svg>`;
+const rt=$('#rt'),mk=$('#mk'),L=rt.getTotalLength();
+function ride(){if(calm)return;rt.style.strokeDasharray=L;let t0;const f=t=>{t0??=t;const k=Math.min(1,(t-t0)/2600),e=k<.5?2*k*k:1-(2-2*k)**2/2,p=rt.getPointAtLength(L*e);rt.style.strokeDashoffset=L*(1-e);mk.setAttribute('cx',p.x);mk.setAttribute('cy',p.y);if(k<1)requestAnimationFrame(f);else $('#ring').animate([{r:'10px',opacity:1},{r:'44px',opacity:0}],{duration:900,iterations:2,easing:E})};requestAnimationFrame(f)}
+const rise=(e,d=0,y='24px')=>e.animate([{opacity:0,translate:'0 '+y},{opacity:1,translate:'0 0'}],{duration:800,delay:d,easing:E,fill:'backwards'});
+const h=$('.hero h1');h.innerHTML=h.innerHTML.split('<br>').map(l=>`<span class="ln"><span>${l}</span></span>`).join('');
+const cup=$('.cup');
+if(!calm){
+ $$('.ln>span').forEach((e,i)=>rise(e,150+i*130,'105%'));$$('.hero .eyebrow,.hero h1~p,.hero-actions').forEach((e,i)=>rise(e,i?350+i*120:0));
+ cup.animate([{opacity:0,scale:.85},{opacity:1,scale:1}],{duration:1100,easing:E,fill:'backwards'});
+ let tx=0,x=0,sy=0,y=0,raf=0;
+ const tick=()=>{x+=(tx-x)*.07;y+=(sy-y)*.09;cup.style.rotate=x*7+'deg';cup.style.translate=`${x*10}px ${y}px`;raf=Math.abs(tx-x)+Math.abs(sy-y)>.01?requestAnimationFrame(tick):0},go=()=>raf||=requestAnimationFrame(tick);
+ art.addEventListener('pointermove',e=>{if(e.pointerType!='mouse')return;const r=art.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;go()});art.addEventListener('pointerleave',()=>{tx=0;go()});
+ addEventListener('scroll',()=>{sy=Math.min(scrollY,600)*.08;go()},{passive:true});
+}
+const io=new IntersectionObserver(a=>{let n=0;a.forEach(({target:t,isIntersecting:v})=>{if(!v)return;io.unobserve(t);t.style.opacity='';if(t.matches('h2'))t.animate([{clipPath:'inset(0 0 100% 0)',translate:'0 30px'},{clipPath:'inset(-10% 0 -10% 0)',translate:'0 0'}],{duration:900,easing:E});else rise(t,n++*90);if(t===dl)ride()})},{threshold:.2});
+$$('main section:not(.hero) h2,.section-head p,.product,.benefit,.step,.story-art,.route').forEach(e=>{if(!calm){e.style.opacity=0;io.observe(e)}});
+const vis=new IntersectionObserver(a=>a.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));$$('main section,.ticker').forEach(e=>vis.observe(e));
+$$('.add').forEach(b=>{b.setAttribute('aria-label','Добавить в корзину: '+b.closest('.product').querySelector('h3').textContent);b.addEventListener('click',()=>{b.animate({scale:[1,.82,1]},{duration:300});$('#cartCount').animate({translate:['0 -6px','0 0']},{duration:350,easing:E});b.classList.add('ok');clearTimeout(b.t);b.t=setTimeout(()=>b.classList.remove('ok'),1100)})});
+addEventListener('keydown',e=>{if(e.key=='Escape')closeCart()});
+})();
+</script>
+<script>
+(()=>{
+const art=document.querySelector('.story-art'),g=art&&art.querySelector('.beanG');if(!g)return;
+const svg=g.ownerSVGElement,body=g.innerHTML,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const C=[[225,70],[219,96],[200,112],[207,134],[193,156],[212,180],[214,202],[227,224],[211,244],[214,268],[191,284],[188,305],[170,328]],line='M'+C.join('L');
+const face=d=>line+'L'+C.map(([x,y],i)=>[x+d*36*Math.sin(i/12*Math.PI),y]).reverse().join('L')+'Z';
+const half=(k,d,x)=>`<g class="h${k}"><g clip-path="url(#bk${k})">${body}</g><g class="cut" opacity="0"><path d="${face(d)}" fill="url(#inr)" stroke="#3a190b" stroke-width="3" stroke-linejoin="round"/><path d="${line}" fill="none" stroke="#f3cf9e" stroke-width="2.5" stroke-linejoin="round"/>${[[14,140],[20,185],[11,225],[17,255],[9,120]].map(([a,y])=>`<circle cx="${x+d*a}" cy="${y}" r="2.6" fill="#5a2a12" opacity=".55"/>`).join('')}</g></g>`;
+g.innerHTML=`<defs><clipPath id="bkL"><path d="M0 0H225V70L${C.join('L')}V400H0Z"/></clipPath><clipPath id="bkR"><path d="M400 0H225V70L${C.join('L')}V400H400Z"/></clipPath><linearGradient id="inr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9a36c"/><stop offset=".6" stop-color="#a5622f"/><stop offset="1" stop-color="#5a2a12"/></linearGradient><radialGradient id="dp"><stop offset="0" stop-color="#8a4a22"/><stop offset="1" stop-color="#2a0f05"/></radialGradient></defs>
+<ellipse class="core" cx="204" cy="200" rx="0" ry="112" fill="url(#dp)"/>${half('L',-1,208)}${half('R',1,208)}
+<path class="ck" d="${line}M207 134L170 143L158 132M227 224L260 214L272 224M191 284L162 276" fill="none" stroke="#f0c48d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/>`;
+const q=c=>svg.querySelector('.'+c),cl=v=>Math.max(0,Math.min(1,v)),seg=(t,a,b)=>cl((t-a)/(b-a)),ease=v=>v*v*(3-2*v),rnd=(a,b)=>a+Math.random()*(b-a);
+let raf=0,cv,x,W,H,floor,t0,last,bits=[],burst;
+const dot=(px,py,r,c)=>{x.fillStyle=c;x.beginPath();x.arc(px,py,Math.max(0,r),0,7);x.fill()};
+const at=(px,py)=>{const p=new DOMPoint(px,py).matrixTransform(g.getScreenCTM()),b=cv.getBoundingClientRect();return[p.x-b.left,p.y-b.top]};
+function setup(){
+ cv=document.createElement('canvas');cv.className='pourC';cv.setAttribute('aria-hidden','true');
+ const top=art.getBoundingClientRect().top+scrollY,sec=art.closest('section').getBoundingClientRect().bottom+scrollY,d=Math.min(2,devicePixelRatio||1);
+ W=document.documentElement.clientWidth;floor=sec-top;H=Math.min(floor+300,document.documentElement.scrollHeight-top);
+ cv.width=W*d;cv.height=H*d;cv.style.cssText=`top:${top}px;width:${W}px;height:${H}px`;document.body.appendChild(cv);x=cv.getContext('2d');x.scale(d,d);
+}
+function frame(now){
+ t0||=now;const t=(now-t0)/1000,dt=Math.min(.033,(now-(last||now))/1000);last=now;
+ // раскол: дрожь, трещины, рывок с отдачей, плавное смыкание
+ const u=seg(t,1,1.55),open=(1+2.7*(u-1)**3+1.7*(u-1)**2)*(1-ease(seg(t,6,7)));
+ const sh=t<1?Math.sin(t*75)*3.5*t*t:0;
+ q('hL').setAttribute('transform',`translate(${sh-30*open} ${8*open}) rotate(${11*open} 225 70)`);
+ q('hR').setAttribute('transform',`translate(${sh+30*open} ${8*open}) rotate(${-11*open} 225 70)`);
+ q('core').setAttribute('rx',Math.max(0,34*open));
+ svg.querySelectorAll('.cut').forEach(e=>e.setAttribute('opacity',cl(open*1.6)));
+ q('ck').setAttribute('stroke-dashoffset',1-ease(seg(t,.2,1)));q('ck').setAttribute('opacity',t<1?1:0);
+ x.clearRect(0,0,W,H);
+ const [ox,oy]=at(203,262),F=floor-oy,G=1500;
+ if(!burst&&t>1){burst=1;for(let i=0;i<34;i++){const [bx,by]=at(rnd(190,225),rnd(100,290));bits.push({x:bx,y:by,vx:rnd(-260,260),vy:rnd(-360,60),r:rnd(1.5,6),c:i%3?'#5a2a12':'#c98a4b',life:rnd(.7,1.3)})}}
+ // струя
+ const fall=a=>{const k=Math.max(0,t-a);return Math.min(F,120*k+G/2*k*k)},head=fall(1.2),tail=fall(5.2),power=seg(t,1.2,1.7)*(1-.75*seg(t,4.4,5.2));
+ if(head>tail){
+  const L=[],R=[],M=[];
+  for(let i=0;i<=44;i++){const d=tail+(head-tail)*i/44,k=d/(F||1),
+   cx=ox+Math.sin(d*.022-t*11)*7*k+Math.sin(d*.008+t*3)*5*k,
+   w=(5+19*power)*(1-.5*Math.sqrt(k))*(1+.12*Math.sin(d*.06-t*22))+(k>.93?(k-.93)*190*power:0);
+   L.push([cx-w,oy+d]);R.unshift([cx+w,oy+d]);M.push([cx-w*.4,oy+d])}
+  const gr=x.createLinearGradient(ox-26,0,ox+26,0);gr.addColorStop(0,'#2a0f05');gr.addColorStop(.35,'#8a4a22');gr.addColorStop(.6,'#5a2a12');gr.addColorStop(1,'#2a0f05');
+  const path=a=>{x.beginPath();a.forEach(([a,b],i)=>i?x.lineTo(a,b):x.moveTo(a,b))};
+  path([...L,...R]);x.fillStyle=gr;x.fill();
+  path(M);x.strokeStyle='#e6ab6e';x.lineWidth=3*power+1;x.lineCap='round';x.setLineDash([38,30]);x.lineDashOffset=-t*520;x.stroke();x.setLineDash([]);
+  dot(ox,oy+tail,(5+19*power)*.8,'#4a2010');
+  if(head>=F)for(let i=0;i<2;i++)bits.push({x:ox+rnd(-18,18),y:floor-6,vx:rnd(-210,210),vy:rnd(-330,-90),r:rnd(1.5,4.5)*power+1,c:'#6e351b',life:.6});
+ }
+ // лужа по краю секции и потёки на следующий блок
+ const spread=1-(1-seg(t,1.75,5.4))**3,drain=ease(seg(t,6.3,8.4)),half=Math.min(W*.48,560)*spread*(1-.25*drain);
+ if(half>2&&drain<1){
+  x.globalAlpha=1-drain;
+  const l=Math.max(0,ox-half),r=Math.min(W,ox+half),th=18*(1-drain*.7),wave=(px,a)=>Math.sin(px*.035+t*a)*3.5*(1-drain);
+  x.fillStyle='#4a2010';x.beginPath();x.moveTo(l,floor);
+  for(let px=l;px<=r;px+=8)x.lineTo(px,floor-th*Math.sin(Math.PI*(px-l)/(r-l))**.35+wave(px,7));
+  for(let px=r;px>=l;px-=8)x.lineTo(px,floor+th*.6*Math.sin(Math.PI*(px-l)/(r-l))**.35+wave(px,-5));
+  x.fill();
+  x.strokeStyle='#c98a4b';x.lineWidth=2;x.beginPath();for(let px=l+30;px<r-30;px+=8)x[px>l+30?'lineTo':'moveTo'](px,floor-th*.55+wave(px,7));x.stroke();
+  [-.82,-.55,-.27,.1,.38,.66,.88].forEach((k,i)=>{
+   const px=ox+k*half,n=ease(seg(t,2.6+(i*3%7)*.25,6.2)),len=(70+(i*53%150))*n,w=5+i%3*2;
+   if(!n||px<0||px>W)return;
+   x.fillStyle='#4a2010';x.beginPath();x.moveTo(px-w*2.4,floor+4);x.quadraticCurveTo(px-w*.6,floor+8,px-w*.6,floor+len);x.lineTo(px+w*.6,floor+len);x.quadraticCurveTo(px+w*.6,floor+8,px+w*2.4,floor+4);x.fill();
+   dot(px,floor+len,w,'#4a2010');dot(px-w*.35,floor+len-w*.25,w*.25,'#e6ab6e');
+  });
+  x.globalAlpha=1;
+ }
+ bits=bits.filter(b=>{b.age=(b.age||0)+dt;b.vy+=900*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;x.globalAlpha=1-seg(b.age,b.life*.6,b.life);dot(b.x,b.y,b.r,b.c);x.globalAlpha=1;return b.age<b.life});
+ if(t<8.5)raf=requestAnimationFrame(frame);else{cv.remove();raf=0;bits=[]}
+}
+const play=()=>{if(raf||calm)return;setup();t0=last=burst=0;raf=requestAnimationFrame(frame)};
+svg.removeAttribute('aria-hidden');svg.setAttribute('role','button');svg.setAttribute('tabindex','0');svg.setAttribute('aria-label','Расколоть кофейное зерно');svg.style.cursor='pointer';
+svg.addEventListener('click',play);svg.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();play()}});
+const io=new IntersectionObserver(a=>{if(a[0].isIntersecting){io.disconnect();setTimeout(play,900)}},{threshold:.7});io.observe(art);
+})();
+</script>
+<script>
+(()=>{
+const $=q=>document.querySelector(q),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// переходы между секциями
+[['#menu','M0 34C180 0 330 60 560 34S900 6 1200 30'],['#story','M0 20C240 20 260 56 420 52S560 8 800 18S1040 54 1200 26'],['#delivery','M0 40C150 56 300 10 520 14S820 58 990 40S1140 12 1200 18']].forEach(([id,d])=>{
+ const sec=$(id);if(!sec)return;let f=getComputedStyle(sec).backgroundColor;if(f=='rgba(0, 0, 0, 0)')f='#fff8ed';
+ let u=sec.previousElementSibling,up=u?getComputedStyle(u).backgroundColor:'';
+ sec.insertAdjacentHTML('beforebegin',`<svg class="wave" style="background:${up}" viewBox="0 0 1200 56" preserveAspectRatio="none" aria-hidden="true"><path d="${d}V56H0Z" fill="${f}"/><path d="${d}" fill="none" stroke="#b96b35" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>`);
+});
+// фирменные стикеры
+[['.section-head p','#d8fa55','MOOD ON'],['.story-grid>div','#ff713d','С ЗЕРНА'],['#delivery .delivery-grid>div','#d8fa55','В ПУТИ']].forEach(([q,c,t])=>{const e=$(q);e&&e.insertAdjacentHTML('beforeend',`<div><svg class="stk" viewBox="-50 -50 100 100" aria-hidden="true"><path d="${Array.from({length:24},(_,i)=>{const a=i*Math.PI/12,r=i%2?41:48;return(i?'L':'M')+r*Math.cos(a)+' '+r*Math.sin(a)}).join('')}Z" fill="${c}"/><ellipse cy="-15" rx="7" ry="10" fill="#4a2413" transform="rotate(30 0 -15)"/><path d="M3-24q-9 8-4 18" fill="none" stroke="${c}" stroke-width="2"/><text y="16" text-anchor="middle" font-size="13" font-weight="800" fill="#21150f">${t}</text></svg></div>`)});
+if(calm)return;
+// акцентное слово и кинематографичный раскол
+const em=$('.hero h1 em');if(em){em.style.display='inline-block';em.animate([{scale:.9,translate:'-10px 0'},{scale:1.04,translate:'4px 0',offset:.7},{scale:1,translate:'0 0'}],{duration:900,delay:650,fill:'backwards',easing:'ease-out'})}
+const bs=$('.story-art svg');if(bs){let z;const zoom=()=>{z?.cancel();z=bs.animate([{scale:1},{scale:.97,offset:.11},{scale:1.1,offset:.2},{scale:1.07,offset:.75},{scale:1}],{duration:7500,easing:'ease-in-out'})};bs.addEventListener('click',()=>{if(!z||z.playState!='running')zoom()});
+ bs.querySelectorAll('.cut').forEach(c=>c.insertAdjacentHTML('beforeend','<path d="M204 130q-18 30 0 55t2 70M200 185l-16 12M205 240l-18 14" fill="none" stroke="#f3cf9e" stroke-width="1.5" opacity=".6" stroke-linecap="round"/>'));
+ const o=new IntersectionObserver(a=>{if(a[0].isIntersecting){o.disconnect();setTimeout(zoom,900)}},{threshold:.7});o.observe(bs.parentNode)}
+// hero: параллакс, приближение курсора
+const art=$('.hero-art'),cup=$('.cup');
+art.querySelectorAll('.deco').forEach((e,i)=>e.style.setProperty('--d',[26,-18,40,-32,14][i%5]+'px'));
+let box;const reset=()=>{box=null;art.style.setProperty('--px',0);art.style.setProperty('--py',0);cup.style.scale=''};
+art.addEventListener('pointerenter',()=>box=art.getBoundingClientRect());addEventListener('scroll',()=>box=null,{passive:true});
+art.addEventListener('pointermove',e=>{if(e.pointerType!='mouse')return;box||=art.getBoundingClientRect();const x=(e.clientX-box.left)/box.width-.5,y=(e.clientY-box.top)/box.height-.5;art.style.setProperty('--px',x);art.style.setProperty('--py',y);cup.style.scale=1+Math.max(0,.5-Math.hypot(x,y))*.1});
+art.addEventListener('pointerleave',reset);cup.style.transition='scale .5s';
+// курсор-зерно: только над иллюстрациями и кнопками
+if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+const c=document.createElement('div');c.className='cur';c.setAttribute('aria-hidden','true');c.innerHTML='<i></i><svg viewBox="-15 -15 30 30"><g transform="rotate(35)"><ellipse rx="9" ry="13" fill="#4a2413" stroke="#fff8ed" stroke-width="1.5"/><path d="M1-11q-9 10 0 22" fill="none" stroke="#d8fa55" stroke-width="2"/></g></svg>';document.body.appendChild(c);
+let x=0,y=0,tx=0,ty=0,raf=0;
+const tick=()=>{x+=(tx-x)*.22;y+=(ty-y)*.22;c.style.translate=`${x}px ${y}px`;raf=Math.abs(tx-x)+Math.abs(ty-y)>.3?requestAnimationFrame(tick):0};
+addEventListener('pointermove',e=>{const t=e.target.closest?.('.hero-art,.story-art>svg,.scene'),h=e.target.closest?.('a,button');if(!c.classList.contains('on')){x=e.clientX;y=e.clientY}tx=e.clientX;ty=e.clientY;c.classList.toggle('on',!!(t||h));c.classList.toggle('art',!!t);c.classList.toggle('hot',!t&&!!h);raf||=requestAnimationFrame(tick)},{passive:true});
+addEventListener('pointerdown',()=>c.classList.add('down'));addEventListener('pointerup',()=>c.classList.remove('down'));
+document.documentElement.addEventListener('pointerleave',()=>c.classList.remove('on'));
+})();
+</script>
+<script>
+(()=>{
+// крышка, конденсат, блики и этикетка главного стакана
+const g=document.querySelector('.cup .glass');
+if(g){const label=g.lastElementChild;
+label.insertAdjacentHTML('beforebegin','<g fill="#fff">'+[[74,76,2.4],[79,90,1.4],[123,84,2],[119,153,2.8],[84,166,2],[112,178,1.5],[78,140,1.3]].map(([x,y,r])=>`<path d="M${x} ${y-r*2}C${x+r} ${y-r} ${x+r} ${y+r} ${x} ${y+r}S${x-r} ${y-r} ${x} ${y-r*2}Z" opacity=".7"/>`).join('')+'</g><path d="M132 68L122 186" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"/><path d="M76 184Q100 194 124 184" fill="none" stroke="#fff" stroke-width="2" opacity=".5"/>');
+
+g.insertAdjacentHTML('beforeend','<path d="M55 52Q58 45 72 43H128Q142 45 145 52Q145 59 100 60T55 52Z" fill="#3a2419"/><path d="M62 51Q100 57 138 51" fill="none" stroke="#8a664f" stroke-width="1.5"/><path d="M74 46Q78 31 100 31T126 46Q100 51 74 46Z" fill="#4b3022"/><path d="M82 41Q87 34 100 34" fill="none" stroke="#a8836a" stroke-width="2" stroke-linecap="round"/><ellipse cx="113" cy="39" rx="6" ry="2.2" fill="#1d100a"/>')}
+// активный раздел в меню
+const links=[...document.querySelectorAll('.navlinks a')],io=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting)links.forEach(l=>l.hash=='#'+e.target.id?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'))}),{rootMargin:'-45% 0px -54%'});
+document.querySelectorAll('main section').forEach(x=>io.observe(x));
+// корзина: мягкое открытие и отклик на изменение количества
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const box=document.getElementById('cartContent'),open=window.openCart,change=window.changeQty;
+window.openCart=()=>{open();box.animate([{opacity:0,translate:'24px 0'},{opacity:1,translate:'0 0'}],{duration:380,easing:'cubic-bezier(.2,.8,.2,1)'})};
+window.changeQty=(n,d)=>{const lines=()=>[...box.querySelectorAll('.cart-line')],i=lines().findIndex(l=>l.querySelector('b').textContent==n),btn=d>0?1:0;change(n,d);const l=lines().find(l=>l.querySelector('b').textContent==n);if(l){l.querySelector('.qty b').animate({scale:[1.45,1]},{duration:250,easing:'ease-out'});l.querySelectorAll('.qty button')[btn].focus()}else(box.querySelector('button'))?.focus()};
+})();
+</script>
+</body></html>
